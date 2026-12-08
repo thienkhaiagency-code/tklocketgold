@@ -1,10 +1,11 @@
 // ============================================================
-// Locket Gold Unlocker — Core Logic
-// Bắt API: firebaseremoteconfig.googleapis.com & api.revenuecat.com
-// Bản tinh gọn: Bỏ toàn bộ caption, chỉ giữ tính năng lõi.
+// Locket Gold Unlocker — Core Logic + Remote Captions
 // ============================================================
 
 const MEMBER_SINCE = "28/02/2026";
+
+// LINK RAW FILE CAPTIONS.JS CỦA ÔNG
+const CAPTIONS_URL = "https://raw.githubusercontent.com/thienkhaiagency-code/tklocketgold/main/captions.js"; 
 
 function safeJson(s, fb) { try { return JSON.parse(s); } catch { return fb; } }
 
@@ -226,7 +227,22 @@ else if (url.includes("firebaseremoteconfig") && body && typeof body === "object
     start_at: "2020-01-01T00:00:00", end_at: "2099-12-31T23:59:59", use_local_time_zone: true,
   });
 
-  $done({ body: JSON.stringify(body) });
+  // TẢI FILE CAPTIONS.JS TỪ GITHUB
+  $httpClient.get(CAPTIONS_URL, function(error, response, data) {
+    if (!error && response.status === 200) {
+      try {
+        eval(data); // Nạp biến OVERLAY_ITEMS từ file captions.js
+        if (typeof OVERLAY_ITEMS !== 'undefined') {
+          e.overlay_items = JSON.stringify(OVERLAY_ITEMS);
+        }
+      } catch (err) {
+        // Lỗi cú pháp ở captions.js, bỏ qua để app không bị crash
+      }
+    }
+    // Trả kết quả cho Locket sau khi đã chèn Captions thành công
+    $done({ body: JSON.stringify(body) });
+  });
+
 } else {
   $done({});
 }
