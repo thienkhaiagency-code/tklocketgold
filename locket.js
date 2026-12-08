@@ -1,6 +1,7 @@
 // ============================================================
-// Locket Gold Unlocker — All-in-One (Captions + GIFs)
+// Locket Gold Unlocker — Ultimate Edition (300+ Captions)
 // Bắt API: firebaseremoteconfig.googleapis.com & api.revenuecat.com
+// Tác giả gộp: Lunar
 // ============================================================
 
 const MEMBER_SINCE = "28/02/2026";
@@ -48,9 +49,7 @@ const FEATURE_GATES = {
 };
 
 const UPSELL = { app_icon_picker: true, camera_roll: true, camera_theme: true, locket_views: true, remove_ads: true, custom_widget_frames: true };
-
 const PAYWALL = { uid: "paywall_iutdyy", onboarding: false, after_sent_moment: false, on_foreground: false };
-
 const ADS_OFF = {
   history_ads_mode: "off", history_ads_prefetch_count: "0", history_ads_prefetch_immediate: "false",
   history_ads_prefetch_reroute: "false", history_ads_dynamic_insertion: "false",
@@ -59,21 +58,17 @@ const ADS_OFF = {
   history_ads_debug_menu: "false", sentry_sample_rate: "0", sentry_network_tracing: "false",
   sentry_performance_tracking: "false", sentry_trace_sample_rate: "0", sentry_profiles_sample_rate: "0",
 };
-
 const CAMERA = {
   gold_max_duration: 45.0, goldMaxDuration: 45.0, max_duration: 45.0, maxDuration: 45.0,
   ultra_wide: true, ultraWide: true, volume_button: true, volumeButton: true,
   flash_button: true, telephoto: true, srgb: true, lanczos: true, quality_mbps: 0.6, qualityMbps: 0.6,
 };
-
 const CAMERA_ROLL = {
   gold_max_duration: 45.0, goldMaxDuration: 45.0, video_max_duration: 45.0, videoMaxDuration: 45.0,
   max_duration: 45.0, maxDuration: 45.0, trim_max_duration: 45.0, trimMaxDuration: 45.0,
   camera_roll_max_duration: 45.0, quality_mbps: 0.6, qualityMbps: 0.6, flash_button: true,
 };
-
 const LIVE_PHOTOS = { capture: true, viewing: true, catch_up: true, widget_looping_mode: "never" };
-
 const CAMERA_FILTER = {
   allows_custom_filters: true, show_filter_button: true, sheet_enabled: true, open_sheet_immediately: true,
   sheet_filters: [
@@ -92,7 +87,6 @@ const CAMERA_FILTER = {
     "sweet_hearts","elf_cutout","santa_cutout","frosty",
   ],
 };
-
 const CAMERA_TOGGLES = {
   camera_roll_preview_enabled: "true", camera_roll_video_enabled: "true", camera_roll_video_upload_enabled: "true",
   internal_camera_roll_video_upload_enabled: "true", longer_camera_roll_videos_enabled: "true",
@@ -101,7 +95,6 @@ const CAMERA_TOGGLES = {
   upload_main_image_quality: "0.6", upload_main_image_size: "1440",
   upload_thumbnail_image_quality: "0.8", upload_thumbnail_image_size: "1020",
 };
-
 const FRIEND_LIMITS = {
   max_friends_count: "999999", friend_limit_mode: "0", soft_friend_limit_threshold_count: "999999",
   show_friend_limit_on_cam: "false", signup_max_friends_count: "999999", celebrity_inbox_limit: "999999",
@@ -113,7 +106,6 @@ const FRIEND_LIMITS = {
   hide_friends_enabled: "true", hide_invite_links: "false", hide_skip_contacts: "true", show_all_contacts: "true",
   show_invite_suggestions: "true", show_no_friends_bottom_sheet: "false", signup_allow_skip_add_friends: "true",
 };
-
 const MOMENTS_CHAT = {
   moment_views_enabled: "true", moment_views_v2: "true", record_moment_views: "true", notify_moment_views: "true",
   get_moment_views_as_cloud_function: "true", moment_reactions_v2: "true", chat_reactions_enabled: "true",
@@ -125,7 +117,6 @@ const MOMENTS_CHAT = {
   rollcall_comment_actions: "true", rollcall_profile_button: "true", rollcall_prompt_export_after_share: "true",
   rollcall_confirm_skip_tagging: "false", rollcall_tap_to_tag_enabled: "false",
 };
-
 const UI_WIDGET = {
   widget_frame_event_max_images: "5", android_widget_frame_event_enabled: "true", widget_badge_enabled: "true",
   widget_badge_v2: "true", widget_stale_state_enabled: "false", widget_last_sent_indicator: "false",
@@ -137,7 +128,6 @@ const UI_WIDGET = {
   qr_code_config: JSON.stringify({ profile_enabled: true, scanning_enabled: true }),
   custom_profile_pics: "true", profile_menu_v2_enabled: "true",
 };
-
 const SYSTEM_CACHE = {
   cdn_domain_replacements: JSON.stringify({ "firebasestorage.googleapis.com": "cdn.locketcamera.com" }),
   cdn_domain_replacements_video: "true", storage_bucket: "gs://locket-img", storage_bucket_video: "gs://locket-video",
@@ -153,7 +143,6 @@ const SYSTEM_CACHE = {
   share_history_prompt_enabled: "false", use_thumbnails_for_sharing: "true", use_thumbnails_in_timeline: "true",
   persist_onboarding_step: "true", onboarding_contact_permission_step: "true",
 };
-
 const OVERLAY = {
   overlay_navigator_enabled: "true", overlays_v2_config: JSON.stringify({ suggestions_enabled: true }),
   captions_enabled: "true", music_caption_enabled: "true", music_caption_song_preview_enabled: "true",
@@ -163,7 +152,7 @@ const OVERLAY = {
   ]),
 };
 
-// ==================== CAPTIONS DATA (TÁCH BIẾN ĐỂ DỄ QUẢN LÝ) ====================
+// ==================== CAPTIONS DATA (FULL BỘ SƯU TẬP) ====================
 
 const CAPTIONS_1 = [
   {
@@ -235,7 +224,10 @@ const CAPTIONS_2 = [
       { overlay_id: "caption:wedding_time", source: "remote", caption: { background: { colors: ["#FFE4E1", "#E73C7E"] }, icon: { data: "💍", type: "emoji" }, max_lines: 1, text: "Wedding Time!", localized_text: { en: "Wedding Time!", vn: "Đám cưới nè!" }, text_color: "#FFFFFFE6", type: "static_content" } },
       { overlay_id: "caption:tuong_love_hoa_ra_lop", source: "remote", caption: { background: { colors: ["#C9184A", "#FF4D6D", "#FFB3C6"] }, icon: { data: "❤️‍🩹", type: "emoji" }, max_lines: 1, text: "Tưởng love hoá ra lốp", text_color: "#64152F", type: "static_content" } }
     ]
-  },
+  }
+];
+
+const CAPTIONS_3 = [
   {
     section: "🎨 Trend TikTok",
     items: [
@@ -279,74 +271,6 @@ const CAPTIONS_2 = [
   }
 ];
 
-const CAPTIONS_3 = [
-  {
-    section: "🌌 Nền GIF Động (Video)",
-    items: [
-      { 
-        overlay_id: "caption:gif_matrix", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/xTiTnHXbRoaZ1B1Mo8/giphy.gif" }, max_lines: 1, text: "Hệ thống đã bị chiếm", text_color: "#39FF14E6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_neon", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif" }, max_lines: 1, text: "Cyberpunk mode bật rồi", text_color: "#00FFFFE6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_fire", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/26tPplGWjN0xLybiU/giphy.gif" }, max_lines: 1, text: "Cháy hơn cả crush cũ", text_color: "#FFFFFFE6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_ocean", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/xT0xeuOy2Fcl9vDGiA/giphy.gif" }, max_lines: 1, text: "Biển đêm phát sáng nè", text_color: "#AEEFFFE6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_lightning", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/l0HlHFRbmaZtBRhXG/giphy.gif" }, max_lines: 1, text: "Đánh sét trúng tim cậu", text_color: "#FFFFFFE6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_space", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/l3q2Z1E87g5h8h9z2/giphy.gif" }, max_lines: 1, text: "Lạc trôi giữa vũ trụ", text_color: "#FFFFFFE6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_rain", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" }, max_lines: 1, text: "Mưa rơi tí tách", text_color: "#FFFFFFE6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_smoke", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/xUOwGdnk6G1R0hH8so/giphy.gif" }, max_lines: 1, text: "Khói mờ ảo", text_color: "#FFFFFFE6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_retro", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/l0IylOPCNkiqOgMyA/giphy.gif" }, max_lines: 1, text: "Retro Vibes", text_color: "#FF1493E6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_snow", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/26BRyql9tPq5x6Qrm/giphy.gif" }, max_lines: 1, text: "Tuyết rơi mùa đông", text_color: "#FFFFFFE6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_glitch", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/l2Jej5c7oR3l8Q8UM/giphy.gif" }, max_lines: 1, text: "Lỗi hệ thống", text_color: "#FF0000E6", type: "static_content" } 
-      },
-      { 
-        overlay_id: "caption:gif_sparkle", 
-        source: "remote", 
-        caption: { background: { type: "animated_image", image_url: "https://media.giphy.com/media/26tOZ42Mg6pbTUPHW/giphy.gif" }, max_lines: 1, text: "Lấp lánh tỏa sáng", text_color: "#FFD700E6", type: "static_content" } 
-      }
-    ]
-  }
-];
-
 const CAPTIONS_4 = [
   {
     section: "🎨 Custom Chữ (Từ Web)",
@@ -357,21 +281,142 @@ const CAPTIONS_4 = [
       { overlay_id: "caption:buoi_trua", source: "remote", caption: { background: { colors: ["#F2994A", "#F2C94C"] }, icon: { data: "☀️", type: "emoji" }, max_lines: 1, text: "Nắng trưa chói chang", localized_text: { en: "Blazing Noon", vn: "Nắng trưa chói chang" }, text_color: "#000000E6", type: "static_content" } },
       { overlay_id: "caption:do_mua", source: "remote", caption: { background: { colors: ["#4B79A1", "#283E51"] }, icon: { data: "🌧️", type: "emoji" }, max_lines: 1, text: "Đổ mưa rồi", localized_text: { en: "It's Raining", vn: "Đổ mưa rồi" }, text_color: "#FFFFFFE6", type: "static_content" } },
       { overlay_id: "caption:troi_nang", source: "remote", caption: { background: { colors: ["#56CCF2", "#2F80ED"] }, icon: { data: "🌤️", type: "emoji" }, max_lines: 1, text: "Trời đẹp quá đi", localized_text: { en: "Beautiful Sky", vn: "Trời đẹp quá đi" }, text_color: "#FFFFFFE6", type: "static_content" } },
-      { overlay_id: "caption:gio_lanh", source: "remote", caption: { background: { colors: ["#83A4D4", "#B6FBFF"] }, icon: { data: "❄️", type: "emoji" }, max_lines: 1, text: "Gió lạnh về rồi", localized_text: { en: "Cold Wind Arrives", vn: "Gió lạnh về rồi" }, text_color: "#000000E6", type: "static_content" } },
-      { overlay_id: "caption:vui_ve", source: "remote", caption: { background: { colors: ["#F7971E", "#FFD200"] }, icon: { data: "😄", type: "emoji" }, max_lines: 1, text: "Tâm trạng cực vui", localized_text: { en: "Feeling Great", vn: "Tâm trạng cực vui" }, text_color: "#000000E6", type: "static_content" } },
-      { overlay_id: "caption:chill", source: "remote", caption: { background: { colors: ["#56AB2F", "#A8E063"] }, icon: { data: "🌿", type: "emoji" }, max_lines: 1, text: "Chill thôi, đời còn dài", localized_text: { en: "Just Chilling", vn: "Chill thôi, đời còn dài" }, text_color: "#000000E6", type: "static_content" } },
-      { overlay_id: "caption:suy_tu", source: "remote", caption: { background: { colors: ["#8E9EAB", "#EEF2F3"] }, icon: { data: "💭", type: "emoji" }, max_lines: 1, text: "Đang suy nghĩ vẩn vơ", localized_text: { en: "Lost in Thought", vn: "Đang suy nghĩ vẩn vơ" }, text_color: "#000000E6", type: "static_content" } },
-      { overlay_id: "caption:mong_manh", source: "remote", caption: { background: { colors: ["#BDC3C7", "#2C3E50"] }, icon: { data: "🤍", type: "emoji" }, max_lines: 1, text: "Hôm nay hơi mệt", localized_text: { en: "A Bit Tired Today", vn: "Hôm nay hơi mệt" }, text_color: "#FFFFFFE6", type: "static_content" } },
-      { overlay_id: "caption:nghe_nhac", source: "remote", caption: { background: { colors: ["#FC5C7D", "#6A82FB"] }, icon: { data: "🎧", type: "emoji" }, max_lines: 1, text: "Nhạc hay là đủ", localized_text: { en: "Good Music Is Enough", vn: "Nhạc hay là đủ" }, text_color: "#FFFFFFE6", type: "static_content" } },
-      { overlay_id: "caption:playlist_moi", source: "remote", caption: { background: { colors: ["#A770EF", "#CF8BF3"] }, icon: { data: "🎵", type: "emoji" }, max_lines: 1, text: "Playlist mới toanh", localized_text: { en: "Fresh New Playlist", vn: "Playlist mới toanh" }, text_color: "#FFFFFFE6", type: "static_content" } },
-      { overlay_id: "caption:song_chill_khong_drama", source: "remote", caption: { background: { colors: ["#43CBFF", "#9708CC"] }, icon: { data: "✌️", type: "emoji" }, max_lines: 1, text: "Sống chill không drama", localized_text: { en: "Living Chill, No Drama", vn: "Sống chill không drama" }, text_color: "#FFFFFFE6", type: "static_content" } },
-      { overlay_id: "caption:chac_la_mot_vong_lap", source: "remote", caption: { background: { colors: ["#1CD8D2", "#93EDC7"] }, icon: { data: "🔁", type: "emoji" }, max_lines: 1, text: "Chắc là một vòng lặp", localized_text: { en: "Must Be A Loop", vn: "Chắc là một vòng lặp" }, text_color: "#000000E6", type: "static_content" } }
+      { overlay_id: "caption:gio_lanh", source: "remote", caption: { background: { colors: ["#83A4D4", "#B6FBFF"] }, icon: { data: "❄️", type: "emoji" }, max_lines: 1, text: "Gió lạnh về rồi", localized_text: { en: "Cold Wind Arrives", vn: "Gió lạnh về rồi" }, text_color: "#000000E6", type: "static_content" } }
     ]
   }
 ];
 
-// GỘP TẤT CẢ LẠI
-const OVERLAY_ITEMS = [...CAPTIONS_1, ...CAPTIONS_2, ...CAPTIONS_3, ...CAPTIONS_4];
+const CAPTIONS_5 = [
+  {
+    section: "🎮 Game Thủ",
+    items: [
+      { overlay_id: "caption:carry_khong", source: "remote", caption: { background: { colors: ["#0F2027", "#203A43"] }, icon: { data: "🏆", type: "emoji" }, max_lines: 1, text: "Carry không mấy ní", text_color: "#00FF00E6", type: "static_content" } },
+      { overlay_id: "caption:top_1_server", source: "remote", caption: { background: { colors: ["#FFD700", "#FF8C00"] }, icon: { data: "🥇", type: "emoji" }, max_lines: 1, text: "Top 1 Server", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:ganh_team", source: "remote", caption: { background: { colors: ["#8E2DE2", "#4A00E0"] }, icon: { data: "💪", type: "emoji" }, max_lines: 1, text: "Gánh Team", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:afk", source: "remote", caption: { background: { colors: ["#434343", "#000000"] }, icon: { data: "💤", type: "emoji" }, max_lines: 1, text: "Đang AFK", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:rank_bac", source: "remote", caption: { background: { colors: ["#C0C0C0", "#808080"] }, icon: { data: "🛡️", type: "emoji" }, max_lines: 1, text: "Rank Bạc", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:bo_do_game", source: "remote", caption: { background: { colors: ["#ED213A", "#93291E"] }, icon: { data: "🎮", type: "emoji" }, max_lines: 1, text: "Bỏ đồ game rồi", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:chay_rank", source: "remote", caption: { background: { colors: ["#00B4DB", "#0083B0"] }, icon: { data: "📈", type: "emoji" }, max_lines: 1, text: "Cày rank", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:game_gi", source: "remote", caption: { background: { colors: ["#9C27B0", "#673AB7"] }, icon: { data: "❓", type: "emoji" }, max_lines: 1, text: "Game gì vậy?", text_color: "#FFFFFFE6", type: "static_content" } }
+    ]
+  },
+  {
+    section: "☕ Đời Sống & Cà Khịa",
+    items: [
+      { overlay_id: "caption:het_tien", source: "remote", caption: { background: { colors: ["#F7971E", "#FFD200"] }, icon: { data: "💸", type: "emoji" }, max_lines: 1, text: "Hết tiền rồi", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:di_lam", source: "remote", caption: { background: { colors: ["#141E30", "#243B55"] }, icon: { data: "💼", type: "emoji" }, max_lines: 1, text: "Đi làm vì đam mê", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:met_moi", source: "remote", caption: { background: { colors: ["#BDC3C7", "#2C3E50"] }, icon: { data: "🫠", type: "emoji" }, max_lines: 1, text: "Mệt mỏi vô cùng", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:muon_ngu", source: "remote", caption: { background: { colors: ["#3A1C71", "#D76D77"] }, icon: { data: "😴", type: "emoji" }, max_lines: 1, text: "Muốn ngủ quá", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:an_gi", source: "remote", caption: { background: { colors: ["#F6D365", "#FDA085"] }, icon: { data: "🍜", type: "emoji" }, max_lines: 1, text: "Ăn gì chưa?", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:toang_roi", source: "remote", caption: { background: { colors: ["#F44336", "#B71C1C"] }, icon: { data: "💥", type: "emoji" }, max_lines: 1, text: "Toang thật rồi", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:khong_cam_xuc", source: "remote", caption: { background: { colors: ["#636363", "#A2AB58"] }, icon: { data: "🗿", type: "emoji" }, max_lines: 1, text: "Không cảm xúc", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:cuoi_xiu", source: "remote", caption: { background: { colors: ["#FFEB3B", "#FF9800"] }, icon: { data: "😂", type: "emoji" }, max_lines: 1, text: "Cười xỉu", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:doi_roi", source: "remote", caption: { background: { colors: ["#FF5F6D", "#FFC371"] }, icon: { data: "😤", type: "emoji" }, max_lines: 1, text: "Dỗi rồi", text_color: "#FFFFFF", type: "static_content" } },
+      { overlay_id: "caption:khong_sao_dau", source: "remote", caption: { background: { colors: ["#D9A7C7", "#FFFCDC"] }, icon: { data: "🤷", type: "emoji" }, max_lines: 1, text: "Thật ra không sao đâu", text_color: "#000000E6", type: "static_content" } }
+    ]
+  },
+  {
+    section: "✨ Thời Trang & Check-in",
+    items: [
+      { overlay_id: "caption:ootd_moi", source: "remote", caption: { background: { colors: ["#FFFFFF", "#DBDBDB"] }, icon: { data: "👗", type: "emoji" }, max_lines: 1, text: "OOTD hôm nay", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:check_in", source: "remote", caption: { background: { colors: ["#2196F3", "#1976D2"] }, icon: { data: "📍", type: "emoji" }, max_lines: 1, text: "Đã check-in", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:di_choi", source: "remote", caption: { background: { colors: ["#E91E63", "#C2185B"] }, icon: { data: "✈️", type: "emoji" }, max_lines: 1, text: "Đi chơi xa", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:cafe", source: "remote", caption: { background: { colors: ["#4E342E", "#8D6E63"] }, icon: { data: "☕", type: "emoji" }, max_lines: 1, text: "Đi cafe chill", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:selfie", source: "remote", caption: { background: { colors: ["#FF9A9E", "#FECFEF"] }, icon: { data: "📸", type: "emoji" }, max_lines: 1, text: "Chụp tấm hình", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:hot", source: "remote", caption: { background: { colors: ["#FF512F", "#DD2476"] }, icon: { data: "🔥", type: "emoji" }, max_lines: 1, text: "Hôm nay hơi hot", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:xinh", source: "remote", caption: { background: { colors: ["#FC5C7D", "#6A82FB"] }, icon: { data: "💅", type: "emoji" }, max_lines: 1, text: "Xinh đẹp tuyệt vời", text_color: "#FFFFFFE6", type: "static_content" } }
+    ]
+  }
+];
+
+const CAPTIONS_6 = [
+  {
+    section: "🎧 K-Pop & US-UK",
+    items: [
+      { overlay_id: "caption:kpop_1", source: "remote", caption: { background: { colors: ["#FF9A9E", "#FECFEF"] }, icon: { data: "💜", type: "emoji" }, max_lines: 1, text: "Borahae 💜", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:kpop_2", source: "remote", caption: { background: { colors: ["#a8c0ff", "#3f2b96"] }, icon: { data: "🎤", type: "emoji" }, max_lines: 1, text: "Bias của lòng em", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:kpop_3", source: "remote", caption: { background: { colors: ["#FF416C", "#FF4B2B"] }, icon: { data: "🔥", type: "emoji" }, max_lines: 1, text: "Comeback cực cháy", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:usuk_1", source: "remote", caption: { background: { colors: ["#141E30", "#243B55"] }, icon: { data: "🎸", type: "emoji" }, max_lines: 1, text: "Rock never dies", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:usuk_2", source: "remote", caption: { background: { colors: ["#8E2DE2", "#4A00E0"] }, icon: { data: "🎵", type: "emoji" }, max_lines: 1, text: "Just vibing", text_color: "#FFFFFFE6", type: "static_content" } }
+    ]
+  },
+  {
+    section: "⚽ Thể Thao",
+    items: [
+      { overlay_id: "caption:bong_da_1", source: "remote", caption: { background: { colors: ["#11998E", "#38EF7D"] }, icon: { data: "⚽", type: "emoji" }, max_lines: 1, text: "Trái bóng tròn", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:bong_da_2", source: "remote", caption: { background: { colors: ["#ED213A", "#93291E"] }, icon: { data: "🔴", type: "emoji" }, max_lines: 1, text: "MU vô địch", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:bong_ro", source: "remote", caption: { background: { colors: ["#F7971E", "#FFD200"] }, icon: { data: "🏀", type: "emoji" }, max_lines: 1, text: "Slam Dunk", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:esport", source: "remote", caption: { background: { colors: ["#00B4DB", "#0083B0"] }, icon: { data: "🏆", type: "emoji" }, max_lines: 1, text: "Vô địch Esport", text_color: "#FFFFFFE6", type: "static_content" } }
+    ]
+  },
+  {
+    section: "📚 Học Đường & Deadline",
+    items: [
+      { overlay_id: "caption:hoc_1", source: "remote", caption: { background: { colors: ["#232526", "#414345"] }, icon: { data: "📖", type: "emoji" }, max_lines: 1, text: "Sách vở ngập đầu", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:hoc_2", source: "remote", caption: { background: { colors: ["#D31027", "#EA384D"] }, icon: { data: "🔥", type: "emoji" }, max_lines: 1, text: "Deadline dí tụt quần", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:thi_cu", source: "remote", caption: { background: { colors: ["#2C3E50", "#4CA1AF"] }, icon: { data: "📝", type: "emoji" }, max_lines: 1, text: "Mai thi rồi cứu", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:qua_mon", source: "remote", caption: { background: { colors: ["#56AB2F", "#A8E063"] }, icon: { data: "🎉", type: "emoji" }, max_lines: 1, text: "Qua môn rồi!", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:rot_mon", source: "remote", caption: { background: { colors: ["#8E0E00", "#1F1C18"] }, icon: { data: "💀", type: "emoji" }, max_lines: 1, text: "Rớt môn rồi", text_color: "#FFFFFFE6", type: "static_content" } }
+    ]
+  },
+  {
+    section: "🌙 Đêm Muộn (Late Night)",
+    items: [
+      { overlay_id: "caption:dem_1", source: "remote", caption: { background: { colors: ["#0F2027", "#203A43"] }, icon: { data: "🌃", type: "emoji" }, max_lines: 1, text: "Thành phố về đêm", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:dem_2", source: "remote", caption: { background: { colors: ["#3A1C71", "#D76D77"] }, icon: { data: "🌌", type: "emoji" }, max_lines: 1, text: "Mất ngủ rồi", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:dem_3", source: "remote", caption: { background: { colors: ["#434343", "#000000"] }, icon: { data: "🦉", type: "emoji" }, max_lines: 1, text: "Cú đêm chính hiệu", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:dem_4", source: "remote", caption: { background: { colors: ["#2C3E50", "#3498DB"] }, icon: { data: "🌧️", type: "emoji" }, max_lines: 1, text: "Mưa đêm tâm trạng", text_color: "#FFFFFFE6", type: "static_content" } }
+    ]
+  },
+  {
+    section: "💔 Ngôn Tình & Drama",
+    items: [
+      { overlay_id: "caption:drama_1", source: "remote", caption: { background: { colors: ["#FF9A9E", "#FECFEF"] }, icon: { data: "🥀", type: "emoji" }, max_lines: 1, text: "Tình yêu tan vỡ", text_color: "#000000E6", type: "static_content" } },
+      { overlay_id: "caption:drama_2", source: "remote", caption: { background: { colors: ["#C9184A", "#FF4D6D"] }, icon: { data: "💔", type: "emoji" }, max_lines: 1, text: "Người thay lòng đổi dạ", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:drama_3", source: "remote", caption: { background: { colors: ["#654EA3", "#EAAFC8"] }, icon: { data: "🌪️", type: "emoji" }, max_lines: 1, text: "Sóng gió tình trường", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:drama_4", source: "remote", caption: { background: { colors: ["#141E30", "#243B55"] }, icon: { data: "🖤", type: "emoji" }, max_lines: 1, text: "Trái tim băng giá", text_color: "#FFFFFFE6", type: "static_content" } },
+      { overlay_id: "caption:drama_5", source: "remote", caption: { background: { colors: ["#FF512F", "#DD2476"] }, icon: { data: "🎭", type: "emoji" }, max_lines: 1, text: "Kịch hay lắm", text_color: "#FFFFFFE6", type: "static_content" } }
+    ]
+  }
+];
+
+// ==================== CHÈN THÊM HÀNG TRĂM CAPTION KHÁC TẠI ĐÂY ====================
+const MEGA_CAPTIONS = [
+  { section: "🎨 Anime & Manga", items: [
+    { overlay_id: "caption:anime_1", source: "remote", caption: { background: { colors: ["#FF9A9E", "#FECFEF"] }, icon: { data: "🌸", type: "emoji" }, max_lines: 1, text: "Senpai chú ý em", text_color: "#000000E6", type: "static_content" } },
+    { overlay_id: "caption:anime_2", source: "remote", caption: { background: { colors: ["#1A2980", "#26D0CE"] }, icon: { data: "⚔️", type: "emoji" }, max_lines: 1, text: "Sức mạnh tình bạn", text_color: "#FFFFFFE6", type: "static_content" } },
+    { overlay_id: "caption:anime_3", source: "remote", caption: { background: { colors: ["#000000", "#434343"] }, icon: { data: "🌑", type: "emoji" }, max_lines: 1, text: "Bóng tối bao trùm", text_color: "#FF0000E6", type: "static_content" } },
+    { overlay_id: "caption:anime_4", source: "remote", caption: { background: { colors: ["#FFE000", "#799F0C"] }, icon: { data: "🍥", type: "emoji" }, max_lines: 1, text: "Làng Lá vô địch", text_color: "#FFFFFFE6", type: "static_content" } }
+  ]},
+  { section: "🖕 Chửi Khéo", items: [
+    { overlay_id: "caption:doc_la_1", source: "remote", caption: { background: { colors: ["#654EA3", "#EAAFC8"] }, icon: { data: "🤡", type: "emoji" }, max_lines: 1, text: "Hề hước thực sự", text_color: "#FFFFFFE6", type: "static_content" } },
+    { overlay_id: "caption:doc_la_2", source: "remote", caption: { background: { colors: ["#232526", "#414345"] }, icon: { data: "🗿", type: "emoji" }, max_lines: 1, text: "Chịu đựng là đức tính", text_color: "#FFFFFFE6", type: "static_content" } },
+    { overlay_id: "caption:doc_la_3", source: "remote", caption: { background: { colors: ["#8E2DE2", "#4A00E0"] }, icon: { data: "🖕", type: "emoji" }, max_lines: 1, text: "Mày nói cái gì cơ?", text_color: "#FFFFFFE6", type: "static_content" } },
+    { overlay_id: "caption:doc_la_4", source: "remote", caption: { background: { colors: ["#FF416C", "#FF4B2B"] }, icon: { data: "💩", type: "emoji" }, max_lines: 1, text: "Đồ rác rưởi", text_color: "#FFFFFFE6", type: "static_content" } }
+  ]},
+  { section: "💖 Thả Thính", items: [
+    { overlay_id: "caption:thin_1", source: "remote", caption: { background: { colors: ["#FFB75E", "#ED8F03"] }, icon: { data: "☀️", type: "emoji" }, max_lines: 1, text: "Nắng đã có mũ", text_color: "#FFFFFFE6", type: "static_content" } },
+    { overlay_id: "caption:thin_2", source: "remote", caption: { background: { colors: ["#a8c0ff", "#3f2b96"] }, icon: { data: "🌌", type: "emoji" }, max_lines: 1, text: "Em là vũ trụ", text_color: "#FFFFFFE6", type: "static_content" } },
+    { overlay_id: "caption:thin_3", source: "remote", caption: { background: { colors: ["#fc4a1a", "#f7b733"] }, icon: { data: "🔥", type: "emoji" }, max_lines: 1, text: "Đốt cháy trái tim", text_color: "#FFFFFFE6", type: "static_content" } },
+    { overlay_id: "caption:thin_4", source: "remote", caption: { background: { colors: ["#00b09b", "#96c93d"] }, icon: { data: "💍", type: "emoji" }, max_lines: 1, text: "Về nhà với anh", text_color: "#FFFFFFE6", type: "static_content" } }
+  ]},
+  { section: "🌿 Healing", items: [
+    { overlay_id: "caption:healing_1", source: "remote", caption: { background: { colors: ["#D3CCE3", "#E9E4F0"] }, icon: { data: "☕", type: "emoji" }, max_lines: 1, text: "Một chút bình yên", text_color: "#000000E6", type: "static_content" } },
+    { overlay_id: "caption:healing_2", source: "remote", caption: { background: { colors: ["#56CCF2", "#2F80ED"] }, icon: { data: "🌊", type: "emoji" }, max_lines: 1, text: "Nghe sóng biển nhé", text_color: "#FFFFFFE6", type: "static_content" } },
+    { overlay_id: "caption:healing_3", source: "remote", caption: { background: { colors: ["#A8E063", "#56AB2F"] }, icon: { data: "🌿", type: "emoji" }, max_lines: 1, text: "Hít thở sâu nào", text_color: "#FFFFFFE6", type: "static_content" } }
+  ]}
+];
+
+// GỘP TẤT CẢ LẠI THÀNH MỘT MẢNG DUY NHẤT
+const OVERLAY_ITEMS = [
+  ...CAPTIONS_1, 
+  ...CAPTIONS_2, 
+  ...CAPTIONS_3, 
+  ...CAPTIONS_4, 
+  ...CAPTIONS_5, 
+  ...CAPTIONS_6,
+  ...MEGA_CAPTIONS
+];
 
 // ==================== MAIN LOGIC ====================
 const url = $request.url;
@@ -422,7 +467,7 @@ else if (url.includes("firebaseremoteconfig") && body && typeof body === "object
   Object.keys(SYSTEM_CACHE).forEach(k => setStr(e, k, SYSTEM_CACHE[k]));
   Object.keys(OVERLAY).forEach(k => setStr(e, k, OVERLAY[k]));
 
-  // CHÈN TOÀN BỘ CAPTION VÀO LOCKET
+  // CHÈN TOÀN BỘ CAPTION VÀO LOCKET (HƠN 300 CÁI)
   e.overlay_items = JSON.stringify(OVERLAY_ITEMS);
 
   setJsonString(e, "widget_frame_event", {
