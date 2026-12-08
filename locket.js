@@ -349,7 +349,7 @@ const CAPTIONS_3 = [
 
 const CAPTIONS_4 = [
   {
-    section: "🎨 ",
+    section: "🎨 Custom Chữ (Từ Web)",
     items: [
       { overlay_id: "caption:binh_minh", source: "remote", caption: { background: { colors: ["#FFD194", "#70E1F5"] }, icon: { data: "🌅", type: "emoji" }, max_lines: 1, text: "Bình minh rực rỡ", localized_text: { en: "Radiant Dawn", vn: "Bình minh rực rỡ" }, text_color: "#000000E6", type: "static_content" } },
       { overlay_id: "caption:hoang_hon", source: "remote", caption: { background: { colors: ["#FF512F", "#DD2476"] }, icon: { data: "🌇", type: "emoji" }, max_lines: 1, text: "Hoàng hôn buông xuống", localized_text: { en: "Sunset Falls", vn: "Hoàng hôn buông xuống" }, text_color: "#FFFFFFE6", type: "static_content" } },
